@@ -1,0 +1,27 @@
+PASS  boot: 19 weapons, FX pools preallocated  
+PASS  begin: play state, 9 enemies, difficulty applied  {"state": "play", "enemies": 9, "diff": "hard"}
+PASS  weapons: all 19 equip exactly their own model  bad=[]
+PASS  enemies: each carries an equipped weapon model  
+PASS  inventory renders weapon icons  
+PASS  grenade: detonates (leaves flight list) within 10s  {"n": 0, "boomI": 5.716299999999991, "act": 56, "rings": 2, "scorch": 1}
+PASS  explosion: visual pools active right after detonation  {"n": 0, "boomI": 5.716299999999991, "act": 56, "rings": 2, "scorch": 1}
+PASS  explosion: point-light flash fires  {"n": 0, "boomI": 5.716299999999991, "act": 56, "rings": 2, "scorch": 1}
+PASS  explosion damage: wall between blast and target cuts damage  {"open": 71.72120779273257, "blocked": 21.51636233781977}
+PASS  explosion: player hurt and knocked up when close  {"hp": 48.41205024593012, "vy": 3.065276985244193}
+PASS  grenade: stops at mall back wall (no tunnelling)  z=-24.41
+PASS  loot: walking onto ammo picks it up  31->30
+PASS  sniper: scope engages to 1 and zoom steps change  scopeT=0.927333454132699 zoom 4->6
+PASS  scope: player body/gun hidden while scoped  {'scopeT': 0.9433298598806049, 'vis': False}
+PASS  shooting: ammo consumed  25
+PASS  swap: timer counts down from SWAP_T to 0 and dip returns to 0  samples=[0.36, 0.29, 0.23, 0.16, 0.09, 0.03, -0.01, -0.01, -0.01, -0.01, -0.01, -0.01]
+PASS  stress: 40 explosions do not grow pools  {"grow": 0}
+PASS  stress: all FX expire after lifetimes  still alive=0
+PASS  AI: loop stable ~6s (no exceptions)  {"alive": 9, "state": "play", "hp": 15.07468375560219}
+PASS  quality: all levels apply  
+PASS  death: state becomes end  end
+PASS  restart from end screen  
+PASS  training mode: passive bots, infinite ammo  {"state": "play", "passive": true, "inf": true, "mode": "training"}
+
+JS ERRORS: 0
+
+23/23 checks passed
