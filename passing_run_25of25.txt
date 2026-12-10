@@ -1,0 +1,28 @@
+PASS A: online panel opens and connects 
+PASS A: room created with a code 
+PASS B: joins by room code 
+PASS A sees 2 players in the lobby 
+PASS A sees B name in the player list 
+PASS room view shows connection count 
+PASS B ready flag reaches the host 
+PASS countdown is shown to both 
+PASS both sessions go live 
+PASS each client sees exactly one remote human (no bots) 
+PASS username label on the remote character 
+PASS A and B have distinct identities 
+PASS B sees A at the position A moved to (<1.5 m after 1.2 s) 
+PASS loot race: exactly one session wins the item 
+PASS A loses HP from B's validated hit (server authority) 
+PASS B sees A's HP dropping (broadcast) 
+PASS A sees B disconnected 
+PASS B reconnects with the same identity 
+PASS B resumes the live match after reconnect 
+PASS A sees B reconnected 
+PASS A eliminates B through the server 
+PASS A is declared the winner 
+PASS B is eliminated on its own screen 
+PASS room returns to lobby after the match 
+PASS no JavaScript errors in any session 
+
+25/25 checks passed
+JS errors: 0
