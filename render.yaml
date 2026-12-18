@@ -1,0 +1,16 @@
+# Render Blueprint for the GAMRIX realtime server (backend/).
+# Render terminates TLS and serves wss://<service>.onrender.com/ws
+services:
+  - type: web
+    name: gamrix-server
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    plan: free
+    envVars:
+      - key: ALLOWED_ORIGINS          # set in the dashboard: https://<your-user>.github.io (origin only)
+        sync: false
+      - key: MIN_PLAYERS
+        value: "2"
+      - key: DROP
+        value: "1"
